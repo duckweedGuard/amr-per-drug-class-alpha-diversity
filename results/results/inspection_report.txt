@@ -1,0 +1,246 @@
+
+==============================================================================
+metadata.tsv  (Martiny et al. 2022)
+==============================================================================
+[metadata] shape = 214,022 rows x 18 columns
+                       dtype  n_missing  pct_missing
+run_accession            str          0         0.00
+sample_accession         str          0         0.00
+project_accession        str          0         0.00
+country                  str      57685        26.95
+location                 str      83361        38.95
+continent                str      57685        26.95
+collection_date          str      64501        30.14
+tax_id                 int64          0         0.00
+host                     str         31         0.01
+host_tax_id          float64      92932        43.42
+instrument_platform      str          0         0.00
+instrument_model         str          0         0.00
+library_layout           str          0         0.00
+raw_reads              int64          0         0.00
+trimmed_reads        float64      46256        21.61
+raw_bases              int64          0         0.00
+trimmed_bases        float64      77287        36.11
+trimmed_fragments    float64        495         0.23
+unique runs = 214,022; samples = 146,661; projects = 6,307
+distinct 'host' labels = 4,655. Top 30:
+host
+Homo sapiens                      95003
+marine metagenome                 30002
+metagenome                        12376
+gut metagenome                    10722
+soil metagenome                    6533
+oral metagenome                    4809
+freshwater metagenome              4494
+Canis lupus familiaris             3439
+mouse gut metagenome               2435
+pig gut metagenome                 2129
+metagenomes                        1747
+wastewater metagenome              1726
+biofilm metagenome                 1692
+Mus musculus                       1462
+Arabidopsis thaliana               1221
+Gallus gallus                      1219
+food metagenome                    1053
+sediment metagenome                 994
+Rusa unicolor                       950
+freshwater sediment metagenome      944
+air metagenome                      914
+Bos taurus                          872
+Crassostrea gigas                   831
+Sus scrofa                          673
+aquatic metagenome                  644
+Syncerus caffer caffer              641
+seawater metagenome                 632
+Oryza sativa                        630
+Pemphiginae                         570
+Macropus sp.                        477
+continent counts:
+continent
+North America     66983
+NaN               57685
+Europe            34167
+Oceania           24372
+Asia              14806
+Pacific Ocean      8094
+Africa             2505
+Atlantic Ocean     1819
+South America      1562
+Not available      1107
+Southern Ocean      336
+Antarctica          335
+Arctic Ocean        112
+Indian Ocean        108
+Red Sea              23
+Norwegian Sea         8
+
+==============================================================================
+ResFinder_anno.tsv
+==============================================================================
+[ResFinder_anno] shape = 19,659 rows x 3 columns
+           dtype  n_missing  pct_missing
+gene         str          0         0.00
+anno_type    str          0         0.00
+anno_value   str         41         0.21
+annotation types:
+anno_type
+Phenotype      12608
+Class           3351
+gene_length     3085
+Mechanism        615
+ARG reference sequences = 3,093; with a Class record = 3,093
+number of Class records per reference sequence:
+1    2957
+2      33
+3      94
+5       8
+6       1
+Class label counts (one reference may carry several classes):
+anno_value
+Beta_lactam                  1960
+Aminoglycoside                262
+Folate_pathway_antagonist     160
+Tetracycline                  150
+Macrolide                     127
+Quinolone                     125
+Lincosamide                   115
+Streptogramin_B                89
+Phenicol                       67
+Missing                        64
+Polymyxin                      53
+Glycopeptide                   44
+Fosfomycin                     40
+Streptogramin_A                39
+Oxazolidinone                  28
+Pleuromutilin                  21
+Fluoroquinolone                 3
+Steroid_antibacterial           3
+Rifampicin                      1
+
+==============================================================================
+ARG.tsv
+==============================================================================
+[ARG] shape = 4,202,375 rows x 13 columns
+                        dtype  n_missing  pct_missing
+run_accession        category          0         0.00
+sample_accession     category          0         0.00
+project_accession    category          0         0.00
+trimmed_fragments       int64          0         0.00
+run_date             category          0         0.00
+kma_version          category          0         0.00
+refSequence          category          0         0.00
+refSequence_length      int64          0         0.00
+refCoveredPositions     int64          0         0.00
+refConsensusSum         int64          0         0.00
+bpTotal                 int64          0         0.00
+fragmentCountAln        int64          0         0.00
+bacterial_fragment    float64       1184         0.03
+runs with >=1 ARG hit = 119,454; distinct ARG references = 2,999
+fragmentCountAln (read count) summary:
+count    4.202375e+06
+mean     1.992980e+02
+std      1.912756e+04
+min      0.000000e+00
+25%      3.000000e+00
+50%      1.100000e+01
+75%      5.300000e+01
+max      3.792390e+07
+coverage fraction (refCoveredPositions/refSequence_length) summary:
+count    4.202375e+06
+mean     5.333275e-01
+std      3.472520e-01
+min      1.001001e-02
+25%      2.068966e-01
+50%      4.895833e-01
+75%      9.183567e-01
+max      1.068841e+00
+
+==============================================================================
+diversity.tsv
+==============================================================================
+[diversity] shape = 547,957 rows x 8 columns
+                      dtype  n_missing  pct_missing
+run_accession           str          0         0.00
+kma_version             str          0         0.00
+category                str          0         0.00
+total_fragments       int64          0         0.00
+category_fragments  float64          0         0.00
+n                     int64          0         0.00
+Shannon             float64         31         0.01
+Simpson             float64       3480         0.64
+rows per category:
+category
+Genera    214251
+Phyla     214251
+ARG       119455
+(run, category) pairs present under >1 kma_version: 2,745 (pipeline keeps the highest kma_version per run)
+category                 ARG         Genera          Phyla
+n       count  119455.000000  214251.000000  214251.000000
+        mean       35.179599     221.095486      19.810881
+        std        29.818287     267.262459      13.652677
+        min         1.000000       1.000000       1.000000
+        25%        13.000000      73.000000       9.000000
+        50%        33.000000     144.000000      17.000000
+        75%        47.000000     277.000000      27.000000
+        max       416.000000    7269.000000     112.000000
+Shannon count  119424.000000  214251.000000  214251.000000
+        mean        2.144318       2.644738       1.118138
+        std         0.900793       1.035808       0.522874
+        min        -0.000000      -0.000000      -0.000000
+        25%         1.676077       2.061955       0.801654
+        50%         2.336770       2.740530       1.134970
+        75%         2.771033       3.248995       1.447890
+        max         4.965980       6.782530       2.875260
+Simpson count  119002.000000  212153.000000  213322.000000
+        mean        0.768385       0.792395       0.526569
+        std         0.247887       0.211286       0.220698
+        min         0.000000       0.000000       0.000000
+        25%         0.755724       0.752833       0.413108
+        50%         0.862491       0.867782       0.578526
+        75%         0.911327       0.922391       0.686219
+        max         0.999994       0.999963       0.999813
+
+==============================================================================
+curatedMetagenomicData sampleMetadata.csv (pinned commit)
+==============================================================================
+[cMD] shape = 22,588 x 141; studies = 93
+study_name                    0
+sample_id                     0
+subject_id                    0
+body_site                     0
+study_condition              25
+antibiotics_current_use    7889
+NCBI_accession             4620
+body_site counts:
+body_site
+stool          21030
+oralcavity       857
+skin             504
+vagina            96
+nasalcavity       93
+milk               8
+cMD samples exploded to 41,944 run accessions
+
+==============================================================================
+LINKAGE + SUITABILITY (target cohort: cMD body_site == 'stool')
+==============================================================================
+cMD stool runs: 36,224 (samples 16,322, studies 77)
+  ... present in Martiny metadata : 24,406
+  ... with genus diversity        : 24,346
+  ... with >=1 ARG hit            : 24,327
+ARG runs that have a genus-diversity row (whole resource): 119,141 / 119,454
+Martiny 'host' label of linked cMD stool runs:
+host
+Homo sapiens      16649
+gut metagenome     5916
+metagenomes        1280
+metagenome          510
+Bacteria             51
+observed ARG references with a non-missing Class: 2,935 / 2,999 (97.87%); references absent from annotation: 0
+              criterion  pass                                                                                                                  evidence
+       1 sample pairing  True                                       24,327 cMD stool runs have both ARG hits and genus diversity (shared run_accession)
+ 2 taxonomic resolution  True diversity.tsv has genus-level richness/Shannon/Simpson; rRNA.tsv not downloaded (needed only for Chao1/manual validation)
+   3 ARG quantification  True                                                               ARG.tsv fragmentCountAln: 4,202,375 non-missing read counts
+4 drug-class annotation  True                                                                  ResFinder Class covers 97.87% of observed ARG references
+    5 metadata / origin  True                                                         Martiny host labels + cMD body_site/study/subject for 24,406 runs
+OVERALL: PASS - proceed with Martiny 2022 + cMD linkage

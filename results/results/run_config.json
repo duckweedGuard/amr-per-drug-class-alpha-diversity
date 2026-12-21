@@ -1,0 +1,16 @@
+{
+  "root": "/app/amr-per-drug-class-alpha-diversity",
+  "random_state": 42,
+  "body_site": "stool",
+  "taxonomy_source": "precomputed",
+  "min_coverage_frac": 0.0,
+  "gene_unit": "gene",
+  "min_class_prevalence": 0.05,
+  "one_sample_per_subject": true,
+  "exclude_antibiotic_users": false,
+  "fdr_alpha": 0.05,
+  "min_abs_rho": 0.1,
+  "top_n_pairs": 5,
+  "min_study_n": 20,
+  "rrna_chunksize": 2000000
+}

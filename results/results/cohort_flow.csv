@@ -1,0 +1,7 @@
+step,n_runs,n_samples
+cMD runs with body_site == 'stool',36224,16499
+drop runs linked to >1 cMD sample,36170,16429
+run present in Martiny metadata.tsv,24358,11109
+run has genus diversity in diversity.tsv,24304,11084
+one run per sample (max trimmed fragments),11084,11084
+one sample per subject (random_state=42),7163,7163

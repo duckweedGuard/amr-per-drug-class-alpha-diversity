@@ -1,0 +1,6 @@
+criterion,pass,evidence
+1 sample pairing,True,"24,327 cMD stool runs have both ARG hits and genus diversity (shared run_accession)"
+2 taxonomic resolution,True,diversity.tsv has genus-level richness/Shannon/Simpson; rRNA.tsv not downloaded (needed only for Chao1/manual validation)
+3 ARG quantification,True,"ARG.tsv fragmentCountAln: 4,202,375 non-missing read counts"
+4 drug-class annotation,True,ResFinder Class covers 97.87% of observed ARG references
+5 metadata / origin,True,"Martiny host labels + cMD body_site/study/subject for 24,406 runs"
